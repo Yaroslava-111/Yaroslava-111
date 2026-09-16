@@ -31,6 +31,16 @@ I design and develop custom CRM solutions that help businesses manage contacts, 
 
 ---
 
+## Tech Stack
+
+| Area | Skills |
+|---|---|
+| 🌐 Frontend | HTML5, CSS3, JavaScript |
+| 🐍 Backend | Python |
+| 🎨 Design | Figma |
+
+---
+
 ## My Philosophy
 
 ```
@@ -49,7 +59,7 @@ I believe in:
 
 <div align="center">
 
-![Yaroslava's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yaroslava&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=a855f7&text_color=c9d1d9)
+![Yaroslava's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yaroslava-111&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=a855f7&text_color=c9d1d9)
 
 </div>
 
@@ -57,7 +67,7 @@ I believe in:
 
 <div align="center">
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Yaroslava&color=7c3aed&style=flat-square&label=Profile+Views)
+![Visitor Count](https://komarev.com/ghpvc/?username=Yaroslava-111&color=7c3aed&style=flat-square&label=Profile+Views)
 
 *"Code is like humor. When you have to explain it, it's bad."* — Cory House
 
