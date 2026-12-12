@@ -1,74 +1,26 @@
-<div align="center">
+# Привет! Я Ярослава 👋
+### Помогаю бизнесу убирать рутину из работы с клиентами
 
-# Hey there, I'm Yaroslava 👋
+**Объединяю заявки, CRM, оплату и уведомления в один процесс — чтобы команда меньше копировала данные и быстрее отвечала клиентам.**
 
-### I turn ideas into digital products — from landing pages to full-scale CRM systems
+Если обращения приходят из разных каналов, сотрудники переносят контакты вручную, а клиентам приходится ждать подтверждения — помогу автоматизировать эти шаги.
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%F0%9F%92%BB+Building+websites+%26+CRM+systems;Turning+complex+ideas+into+clean+code)
+## Какие задачи помогу решить
 
-</div>
-
----
-
-## What I Do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Web Development
-I craft responsive, user-friendly websites that look great and perform even better. From simple landing pages to complex web applications — I build it all.
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ CRM Systems
-I design and develop custom CRM solutions that help businesses manage contacts, automate workflows, and boost productivity. Data-driven. Scalable. Practical.
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack
-
-| Area | Skills |
+| Что происходит сейчас | Что можно автоматизировать |
 |---|---|
-| 🌐 Frontend | HTML5, CSS3, JavaScript |
-| 🐍 Backend | Python |
-| 🎨 Design | Figma |
+| Заявки разбросаны по формам, почте и сообщениям | Собирать обращения в общей таблице или CRM и уведомлять ответственного |
+| Повторные заявки создают лишнюю работу | Проверять повторы по телефону перед добавлением записи |
+| Менеджер вручную готовит подтверждения и платёжные ссылки | Отправлять клиенту письмо со ссылкой на оплату по данным заявки |
+| Команда отвечает на одни и те же вопросы | Готовить ответы с помощью ИИ и информации из вашей базы знаний |
+| Сбой замечают, когда клиент уже пожаловался | Записывать ошибки и уведомлять команду о проблемном этапе |
 
----
+## Мой подход
 
-## My Philosophy
+1. **Разберём вашу задачу.** Посмотрим, где повторяются ручные действия и на каком этапе возникают задержки.
+2. **Предложу схему автоматизации.** Определим, какие действия можно передать системе и где нужно участие сотрудника. Согласуем объём работы, сроки и стоимость.
+3. **Настрою процесс и покажу, как им пользоваться.** Соединю нужные сервисы, проверю обработку заявок, повторов и ошибок. Покажу, где смотреть результаты и как отслеживать работу автоматизации.
 
-```
-💡 "Every project is a problem waiting for an elegant solution."
-```
+## Стек
 
-I believe in:
-- **Clean code** that speaks for itself
-- **User-first** design thinking
-- **Continuous learning** — there's always something new to explore
-- **Building things that matter** — not just things that work
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Yaroslava's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yaroslava-111&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=7c3aed&icon_color=a855f7&text_color=c9d1d9)
-
-</div>
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Yaroslava-111&color=7c3aed&style=flat-square&label=Profile+Views)
-
-*"Code is like humor. When you have to explain it, it's bad."* — Cory House
-
-</div>
+n8n, Docker, NocoDB, Qdrant, amoCRM, Битрикс24, Яндекс.Почта, UniSender, OpenAI, GigaChat, YandexGPT, Robokassa, ЮMoney.
