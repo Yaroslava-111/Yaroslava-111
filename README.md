@@ -1,6 +1,12 @@
+<div align="center">
+
 # Привет! Я Ярослава 👋
 
 ### Вайбкодер и промпт-инженер
+
+![Анимация: автоматизирую заявки, CRM и оплату; настраиваю ИИ-ответы по базе знаний; соединяю сервисы в один процесс](https://readme-typing-svg.demolab.com?font=JetBrains%20Mono&weight=600&size=20&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=700&height=60&repeat=true&lines=%F0%9F%92%BB%20%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D1%83%D1%8E%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%BA%D0%B8%2C%20CRM%20%D0%B8%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%83%3B%F0%9F%A4%96%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%B0%D0%B8%D0%B2%D0%B0%D1%8E%20%D0%98%D0%98-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%B1%D0%B0%D0%B7%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B9%3B%E2%9A%99%EF%B8%8F%20%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D1%8F%D1%8E%20%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B%20%D0%B2%20%D0%BE%D0%B4%D0%B8%D0%BD%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81)
+
+</div>
 
 Превращаю идеи в работающие прототипы с помощью ИИ. Формулирую задачи для AI-инструментов, пишу промпты и проверяю результат на практических сценариях.
 
@@ -16,8 +22,9 @@
 - **Вайбкодинг и промпты:** Cursor, Claude Code, ChatGPT.
 - **Автоматизация:** n8n, интеграции с CRM, почтой и платёжными сервисами.
 - **AI:** OpenAI, GigaChat, YandexGPT.
-- **Данные и инфраструктура:** NocoDB, Qdrant, Docker.
-- **CRM и коммуникации:** amoCRM, Битрикс24, Яндекс.Почта, UniSender.
+- **Векторные базы:** Qdrant, Weaviate, Pinecone.
+- **Данные и инфраструктура:** NocoDB, Docker.
+- **CRM и коммуникации:** Битрикс24, Яндекс.Почта, UniSender.
 - **Платежи:** Robokassa, ЮMoney.
 
 ---
@@ -52,17 +59,8 @@ AI-разбор текста заявки, сохранение данных в 
 
 ---
 
-## 📊 Статистика GitHub
+## 📊 Языки программирования
 
-[![Статистика GitHub Ярославы](https://github-stats-extended.vercel.app/api?username=Yaroslava-111&show_icons=true&locale=ru&theme=transparent)](https://github.com/Yaroslava-111?tab=repositories)
+[![Языки программирования в публичных репозиториях](https://github-stats-extended.vercel.app/api/top-langs?username=Yaroslava-111&layout=compact&langs_count=6&locale=ru&theme=transparent&title_color=7C3AED&custom_title=%D0%AF%D0%B7%D1%8B%D0%BA%D0%B8+%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)](https://github.com/Yaroslava-111?tab=repositories)
 
-<sub>Статистика публичной активности. Данные обновляются автоматически с задержкой из-за кеширования.</sub>
-
-<!--
-Карточка языков подготовлена, но пока скрыта: сервис не возвращает языковые данные для текущих публичных репозиториев.
-Когда в репозиториях появятся распознаваемые GitHub языки кода, уберите этот комментарий и оставьте следующую строку:
-
-[![Языки кода в публичных репозиториях](https://github-stats-extended.vercel.app/api/top-langs?username=Yaroslava-111&layout=compact&langs_count=6&locale=ru&theme=transparent)](https://github.com/Yaroslava-111?tab=repositories)
-
-Эта карточка отражает распределение кода по языкам в репозиториях, а не уровень владения технологиями.
--->
+<sub>Распределение языков по коду публичных репозиториев. Данные обновляются автоматически с задержкой из-за кеширования.</sub>
